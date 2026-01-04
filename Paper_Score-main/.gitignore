@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.pyc
+
+# Flask
+instance/
+.webassets-cache
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Data & Models
+backend/data/*.csv
+backend/models/*.pkl
+*.log
+
+# Uploaded Files (Don't push test files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# PDF files
+*.pdf
+
+# Pre-trained weights and models
+backend/PaperGrading/pre-weights/*
+!backend/PaperGrading/pre-weights/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (if needed later)
+node_modules/
+".env" 

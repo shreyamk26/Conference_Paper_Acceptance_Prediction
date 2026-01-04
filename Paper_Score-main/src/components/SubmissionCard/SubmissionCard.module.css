@@ -1,0 +1,100 @@
+/**
+ * Submission Card Styles
+ */
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.card:hover {
+  border-color: #9E9E9E;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.header {
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0 0 8px 0;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.authors {
+  margin: 0;
+  color: #9E9E9E;
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #9E9E9E;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  color: #FFFFFF;
+}
+
+.badgePending {
+  background-color: #9E9E9E;
+}
+
+.badgeAnalyzing {
+  background-color: #000000;
+}
+
+.badgeComplete {
+  background-color: #4CAF50;
+}
+
+.badgeFailed {
+  background-color: #F44336;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  color: #9E9E9E;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deleteButton:hover {
+  background-color: #F5F5F5;
+  color: #F44336;
+}
+
+.deleteButton:active {
+  transform: scale(0.95);
+}

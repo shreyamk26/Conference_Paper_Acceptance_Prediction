@@ -1,0 +1,115 @@
+/**
+ * Dashboard Page Styles
+ */
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.title {
+  margin: 0 0 8px 0;
+  color: #000000;
+}
+
+.subtitle {
+  margin: 0;
+  color: #9E9E9E;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 64px 24px;
+  background-color: #F5F5F5;
+  border-radius: 8px;
+  border: 2px dashed #E0E0E0;
+}
+
+.emptyIcon {
+  margin: 0 auto 16px;
+  color: #E0E0E0;
+}
+
+.emptyTitle {
+  margin: 0 0 8px 0;
+  color: #000000;
+}
+
+.emptyText {
+  margin: 0 0 24px 0;
+  color: #9E9E9E;
+}
+
+.emptyButton {
+  padding: 12px 24px;
+  background-color: #000000;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+.emptyButton:hover {
+  background-color: #333333;
+}
+
+.loadingContainer {
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.skeleton {
+  background-color: #F5F5F5;
+  border-radius: 8px;
+  padding: 20px;
+  height: 180px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 24px 16px;
+  }
+
+  .grid,
+  .skeletonGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .grid,
+  .skeletonGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,350 @@
+/**
+ * Analytics Page Styles
+ */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.title {
+  margin: 0 0 16px 0;
+  color: #000000;
+}
+
+.selector {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 12px;
+  border: 1px solid #E0E0E0;
+  border-radius: 4px;
+  background-color: #F5F5F5;
+  color: #000000;
+  cursor: pointer;
+}
+
+.selector:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+.loading {
+  text-align: center;
+  padding: 64px 24px;
+  color: #9E9E9E;
+}
+
+.noSelection {
+  text-align: center;
+  padding: 64px 24px;
+  background-color: #F5F5F5;
+  border-radius: 8px;
+  color: #9E9E9E;
+}
+
+.content {
+  display: grid;
+  gap: 24px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.cardTitle {
+  margin: 0 0 16px 0;
+  color: #000000;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.metadataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.metadataTable tr {
+  border-bottom: 1px solid #F5F5F5;
+}
+
+.metadataTable tr:last-child {
+  border-bottom: none;
+}
+
+.metadataTable td {
+  padding: 12px 0;
+}
+
+.metadataTable td:first-child {
+  color: #9E9E9E;
+  width: 30%;
+}
+
+.metadataTable td:last-child {
+  color: #000000;
+}
+
+.scoreGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.scoreCard {
+  text-align: center;
+  padding: 24px;
+  background-color: #F5F5F5;
+  border-radius: 8px;
+}
+
+.scoreLabel {
+  margin: 0 0 8px 0;
+  color: #9E9E9E;
+}
+
+.scoreValue {
+  margin: 0;
+  color: #000000;
+}
+
+.acceptanceBadge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #FFFFFF;
+}
+
+.badgeAccept {
+  background-color: #4CAF50;
+}
+
+.badgeReject {
+  background-color: #F44336;
+}
+
+.badgeMajorRevisions {
+  background-color: #FF9800;
+}
+
+.badgeMinorRevisions {
+  background-color: #2196F3;
+}
+
+.suggestionsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.suggestionItem {
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border-left: 4px solid;
+}
+
+.suggestionHigh {
+  background-color: #FFF5F5;
+  border-left-color: #F44336;
+}
+
+.suggestionMedium {
+  background-color: #FFF8E1;
+  border-left-color: #FF9800;
+}
+
+.suggestionLow {
+  background-color: #F5F5F5;
+  border-left-color: #9E9E9E;
+}
+
+.suggestionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.suggestionCategory {
+  margin: 0;
+  color: #000000;
+}
+
+.severityBadge {
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #FFFFFF;
+}
+
+.severityHigh {
+  background-color: #F44336;
+}
+
+.severityMedium {
+  background-color: #FF9800;
+}
+
+.severityLow {
+  background-color: #9E9E9E;
+}
+
+.suggestionText {
+  margin: 0;
+  color: #000000;
+  line-height: 1.5;
+}
+
+.viewPdfButton {
+  width: 100%;
+  padding: 12px 24px;
+  background-color: #000000;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.viewPdfButton:hover {
+  background-color: #333333;
+}
+
+/* Conference Suggestions Styles */
+.conferenceList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.conferenceItem {
+  padding: 16px;
+  background-color: #F5F5F5;
+  border-radius: 8px;
+  border: 1px solid #E0E0E0;
+}
+
+.conferenceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  gap: 16px;
+}
+
+.conferenceName {
+  margin: 0 0 4px 0;
+  color: #000000;
+}
+
+.conferenceFullName {
+  margin: 0;
+  color: #9E9E9E;
+}
+
+.conferenceScore {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.matchScore {
+  color: #000000;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.matchLabel {
+  color: #9E9E9E;
+}
+
+.conferenceDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #E0E0E0;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.conferenceDetail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detailLabel {
+  color: #9E9E9E;
+}
+
+.tierBadge {
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #FFFFFF;
+}
+
+.tierAStar {
+  background-color: #000000;
+}
+
+.tierA {
+  background-color: #333333;
+}
+
+.tierB {
+  background-color: #666666;
+}
+
+.tierC {
+  background-color: #9E9E9E;
+}
+
+.conferenceRelevance {
+  margin: 0;
+  color: #000000;
+  font-style: italic;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 24px 16px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .scoreGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metadataTable td:first-child {
+    width: 40%;
+  }
+
+  .conferenceHeader {
+    flex-direction: column;
+  }
+
+  .conferenceScore {
+    align-self: flex-start;
+  }
+
+  .conferenceDetails {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
